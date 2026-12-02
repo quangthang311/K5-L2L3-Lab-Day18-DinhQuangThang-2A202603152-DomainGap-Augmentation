@@ -1,0 +1,25 @@
+{
+  "note": "Từ thu4, thêm augmentation nâng cao: đổi phong cách FDA và dán vật thể (paste_car=4, paste_person=2) lên ảnh synth, cùng mosaic=0.8 và mixup=0.1.",
+  "real": 3,
+  "synth": {"count": 200, "night": 0},
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.4,
+    "hsv_v": 0.3,
+    "translate": 0.1,
+    "scale": 0.3,
+    "mosaic": 0.8,
+    "mixup": 0.1
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "fda",
+    "paste_car": 4,
+    "paste_person": 2
+  },
+  "iterations": 600,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,17 @@
+{
+  "note": "Giữ 30+200 từ thu1 và thêm augmentation đơn giản (lật ngang, biến đổi màu HSV, dịch chuyển và thu phóng nhẹ) để tăng đa dạng hình học và ánh sáng.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.4,
+    "hsv_v": 0.3,
+    "translate": 0.1,
+    "scale": 0.3
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
